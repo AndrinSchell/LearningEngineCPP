@@ -1,0 +1,10 @@
+^C:\DEV\CPP\PROJECTS\P1\BUILD\CMAKEFILES\C62B86590643AB6B67530EAC2C00ECDB\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Dev/CPP/Projects/P1 -BC:/Dev/CPP/Projects/P1/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/Dev/CPP/Projects/P1/build/TestProj.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
