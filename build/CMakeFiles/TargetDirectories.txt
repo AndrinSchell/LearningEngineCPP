@@ -1,4 +1,4 @@
-C:/Dev/CPP/Projects/P1/build/CMakeFiles/ImGui.dir
-C:/Dev/CPP/Projects/P1/build/CMakeFiles/TestProj.dir
-C:/Dev/CPP/Projects/P1/build/CMakeFiles/ALL_BUILD.dir
-C:/Dev/CPP/Projects/P1/build/CMakeFiles/ZERO_CHECK.dir
+C:/Dev/Repos/CPPLearning/CPPLrning/build/CMakeFiles/ImGui.dir
+C:/Dev/Repos/CPPLearning/CPPLrning/build/CMakeFiles/TestProj.dir
+C:/Dev/Repos/CPPLearning/CPPLrning/build/CMakeFiles/ALL_BUILD.dir
+C:/Dev/Repos/CPPLearning/CPPLrning/build/CMakeFiles/ZERO_CHECK.dir

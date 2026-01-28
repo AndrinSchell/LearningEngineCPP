@@ -2,10 +2,10 @@
 <Project>
   <ProjectOutputs>
     <ProjectOutput>
-      <FullPath>C:\Dev\CPP\Projects\P1\build\x64\Debug\ZERO_CHECK</FullPath>
+      <FullPath>C:\Dev\Repos\CPPLearning\CPPLrning\build\x64\Debug\ZERO_CHECK</FullPath>
     </ProjectOutput>
     <ProjectOutput>
-      <FullPath>C:\Dev\CPP\Projects\P1\build\Debug\TestProj.exe</FullPath>
+      <FullPath>C:\Dev\Repos\CPPLearning\CPPLrning\build\Debug\TestProj.exe</FullPath>
     </ProjectOutput>
   </ProjectOutputs>
   <ContentFiles />

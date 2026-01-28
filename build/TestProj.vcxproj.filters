@@ -1,16 +1,16 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
   <ItemGroup>
-    <ClCompile Include="C:\Dev\CPP\Projects\P1\src\main.cpp">
+    <ClCompile Include="C:\Dev\Repos\CPPLearning\CPPLrning\src\main.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
-    <CustomBuild Include="C:\Dev\CPP\Projects\P1\CMakeLists.txt" />
+    <CustomBuild Include="C:\Dev\Repos\CPPLearning\CPPLrning\CMakeLists.txt" />
   </ItemGroup>
   <ItemGroup>
     <Filter Include="Source Files">
-      <UniqueIdentifier>{30E590F0-A462-3B80-BA64-1B1C5209F4E6}</UniqueIdentifier>
+      <UniqueIdentifier>{1FC8BE3C-ED63-3326-9FF2-C5827D9A4808}</UniqueIdentifier>
     </Filter>
   </ItemGroup>
 </Project>

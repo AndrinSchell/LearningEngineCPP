@@ -24,9 +24,9 @@ events:
       The output was:
       0
       MSBuild version 17.13.19+0d9f5a35a for .NET Framework
-      Build started 28.01.2026 18:55:53.
+      Build started 28.01.2026 19:18:59.
       
-      Project "C:\\Dev\\CPP\\Projects\\P1\\build\\CMakeFiles\\4.0.1\\CompilerIdCXX\\CompilerIdCXX.vcxproj" on node 1 (default targets).
+      Project "C:\\Dev\\Repos\\CPPLearning\\CPPLrning\\build\\CMakeFiles\\4.0.1\\CompilerIdCXX\\CompilerIdCXX.vcxproj" on node 1 (default targets).
       PrepareForBuild:
         Creating directory "Debug\\".
         Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
@@ -39,7 +39,7 @@ events:
         CMakeCXXCompilerId.cpp
       Link:
         C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.43.34808\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:".\\CompilerIdCXX.exe" /INCREMENTAL:NO /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /PDB:".\\CompilerIdCXX.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:".\\CompilerIdCXX.lib" /MACHINE:X64 Debug\\CMakeCXXCompilerId.obj
-        CompilerIdCXX.vcxproj -> C:\\Dev\\CPP\\Projects\\P1\\build\\CMakeFiles\\4.0.1\\CompilerIdCXX\\CompilerIdCXX.exe
+        CompilerIdCXX.vcxproj -> C:\\Dev\\Repos\\CPPLearning\\CPPLrning\\build\\CMakeFiles\\4.0.1\\CompilerIdCXX\\CompilerIdCXX.exe
       PostBuildEvent:
         for %%i in (cl.exe) do @echo CMAKE_CXX_COMPILER=%%~$PATH:i
         :VCEnd
@@ -47,13 +47,13 @@ events:
       FinalizeBuildStatus:
         Deleting file "Debug\\CompilerIdCXX.tlog\\unsuccessfulbuild".
         Touching "Debug\\CompilerIdCXX.tlog\\CompilerIdCXX.lastbuildstate".
-      Done Building Project "C:\\Dev\\CPP\\Projects\\P1\\build\\CMakeFiles\\4.0.1\\CompilerIdCXX\\CompilerIdCXX.vcxproj" (default targets).
+      Done Building Project "C:\\Dev\\Repos\\CPPLearning\\CPPLrning\\build\\CMakeFiles\\4.0.1\\CompilerIdCXX\\CompilerIdCXX.vcxproj" (default targets).
       
       Build succeeded.
           0 Warning(s)
           0 Error(s)
       
-      Time Elapsed 00:00:00.57
+      Time Elapsed 00:00:00.60
       
       
       Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "CompilerIdCXX.exe"
@@ -61,7 +61,7 @@ events:
       Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "CompilerIdCXX.vcxproj"
       
       The CXX compiler identification is MSVC, found in:
-        C:/Dev/CPP/Projects/P1/build/CMakeFiles/4.0.1/CompilerIdCXX/CompilerIdCXX.exe
+        C:/Dev/Repos/CPPLearning/CPPLrning/build/CMakeFiles/4.0.1/CompilerIdCXX/CompilerIdCXX.exe
       
   -
     kind: "try_compile-v1"
@@ -72,8 +72,8 @@ events:
     checks:
       - "Detecting CXX compiler ABI info"
     directories:
-      source: "C:/Dev/CPP/Projects/P1/build/CMakeFiles/CMakeScratch/TryCompile-pc7wjf"
-      binary: "C:/Dev/CPP/Projects/P1/build/CMakeFiles/CMakeScratch/TryCompile-pc7wjf"
+      source: "C:/Dev/Repos/CPPLearning/CPPLrning/build/CMakeFiles/CMakeScratch/TryCompile-k73q9e"
+      binary: "C:/Dev/Repos/CPPLearning/CPPLrning/build/CMakeFiles/CMakeScratch/TryCompile-k73q9e"
     cmakeVariables:
       CMAKE_CXX_FLAGS: "/DWIN32 /D_WINDOWS /W3 /GR /EHsc"
       CMAKE_CXX_FLAGS_DEBUG: "/MDd /Zi /Ob0 /Od /RTC1"
@@ -83,40 +83,40 @@ events:
       variable: "CMAKE_CXX_ABI_COMPILED"
       cached: true
       stdout: |
-        Change Dir: 'C:/Dev/CPP/Projects/P1/build/CMakeFiles/CMakeScratch/TryCompile-pc7wjf'
+        Change Dir: 'C:/Dev/Repos/CPPLearning/CPPLrning/build/CMakeFiles/CMakeScratch/TryCompile-k73q9e'
         
-        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_5617f.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_4c42e.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
         MSBuild version 17.13.19+0d9f5a35a for .NET Framework
-        Build started 28.01.2026 18:55:55.
+        Build started 28.01.2026 19:19:00.
         
-        Project "C:\\Dev\\CPP\\Projects\\P1\\build\\CMakeFiles\\CMakeScratch\\TryCompile-pc7wjf\\cmTC_5617f.vcxproj" on node 1 (default targets).
+        Project "C:\\Dev\\Repos\\CPPLearning\\CPPLrning\\build\\CMakeFiles\\CMakeScratch\\TryCompile-k73q9e\\cmTC_4c42e.vcxproj" on node 1 (default targets).
         PrepareForBuild:
-          Creating directory "cmTC_5617f.dir\\Debug\\".
+          Creating directory "cmTC_4c42e.dir\\Debug\\".
           Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
-          Creating directory "C:\\Dev\\CPP\\Projects\\P1\\build\\CMakeFiles\\CMakeScratch\\TryCompile-pc7wjf\\Debug\\".
-          Creating directory "cmTC_5617f.dir\\Debug\\cmTC_5617f.tlog\\".
+          Creating directory "C:\\Dev\\Repos\\CPPLearning\\CPPLrning\\build\\CMakeFiles\\CMakeScratch\\TryCompile-k73q9e\\Debug\\".
+          Creating directory "cmTC_4c42e.dir\\Debug\\cmTC_4c42e.tlog\\".
         InitializeBuildStatus:
-          Creating "cmTC_5617f.dir\\Debug\\cmTC_5617f.tlog\\unsuccessfulbuild" because "AlwaysCreate" was specified.
-          Touching "cmTC_5617f.dir\\Debug\\cmTC_5617f.tlog\\unsuccessfulbuild".
+          Creating "cmTC_4c42e.dir\\Debug\\cmTC_4c42e.tlog\\unsuccessfulbuild" because "AlwaysCreate" was specified.
+          Touching "cmTC_4c42e.dir\\Debug\\cmTC_4c42e.tlog\\unsuccessfulbuild".
         ClCompile:
-          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.43.34808\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /GR /Fo"cmTC_5617f.dir\\Debug\\\\" /Fd"cmTC_5617f.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TP /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-4.0\\Modules\\CMakeCXXCompilerABI.cpp"
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.43.34808\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /GR /Fo"cmTC_4c42e.dir\\Debug\\\\" /Fd"cmTC_4c42e.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TP /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-4.0\\Modules\\CMakeCXXCompilerABI.cpp"
           Microsoft (R) C/C++ Optimizing Compiler Version 19.43.34810 for x64
           Copyright (C) Microsoft Corporation.  All rights reserved.
-          cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /GR /Fo"cmTC_5617f.dir\\Debug\\\\" /Fd"cmTC_5617f.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TP /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-4.0\\Modules\\CMakeCXXCompilerABI.cpp"
+          cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /GR /Fo"cmTC_4c42e.dir\\Debug\\\\" /Fd"cmTC_4c42e.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TP /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-4.0\\Modules\\CMakeCXXCompilerABI.cpp"
           CMakeCXXCompilerABI.cpp
         Link:
-          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.43.34808\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:"C:\\Dev\\CPP\\Projects\\P1\\build\\CMakeFiles\\CMakeScratch\\TryCompile-pc7wjf\\Debug\\cmTC_5617f.exe" /INCREMENTAL /ILK:"cmTC_5617f.dir\\Debug\\cmTC_5617f.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Dev/CPP/Projects/P1/build/CMakeFiles/CMakeScratch/TryCompile-pc7wjf/Debug/cmTC_5617f.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"C:/Dev/CPP/Projects/P1/build/CMakeFiles/CMakeScratch/TryCompile-pc7wjf/Debug/cmTC_5617f.lib" /MACHINE:X64  /machine:x64 cmTC_5617f.dir\\Debug\\CMakeCXXCompilerABI.obj
-          cmTC_5617f.vcxproj -> C:\\Dev\\CPP\\Projects\\P1\\build\\CMakeFiles\\CMakeScratch\\TryCompile-pc7wjf\\Debug\\cmTC_5617f.exe
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.43.34808\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:"C:\\Dev\\Repos\\CPPLearning\\CPPLrning\\build\\CMakeFiles\\CMakeScratch\\TryCompile-k73q9e\\Debug\\cmTC_4c42e.exe" /INCREMENTAL /ILK:"cmTC_4c42e.dir\\Debug\\cmTC_4c42e.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Dev/Repos/CPPLearning/CPPLrning/build/CMakeFiles/CMakeScratch/TryCompile-k73q9e/Debug/cmTC_4c42e.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"C:/Dev/Repos/CPPLearning/CPPLrning/build/CMakeFiles/CMakeScratch/TryCompile-k73q9e/Debug/cmTC_4c42e.lib" /MACHINE:X64  /machine:x64 cmTC_4c42e.dir\\Debug\\CMakeCXXCompilerABI.obj
+          cmTC_4c42e.vcxproj -> C:\\Dev\\Repos\\CPPLearning\\CPPLrning\\build\\CMakeFiles\\CMakeScratch\\TryCompile-k73q9e\\Debug\\cmTC_4c42e.exe
         FinalizeBuildStatus:
-          Deleting file "cmTC_5617f.dir\\Debug\\cmTC_5617f.tlog\\unsuccessfulbuild".
-          Touching "cmTC_5617f.dir\\Debug\\cmTC_5617f.tlog\\cmTC_5617f.lastbuildstate".
-        Done Building Project "C:\\Dev\\CPP\\Projects\\P1\\build\\CMakeFiles\\CMakeScratch\\TryCompile-pc7wjf\\cmTC_5617f.vcxproj" (default targets).
+          Deleting file "cmTC_4c42e.dir\\Debug\\cmTC_4c42e.tlog\\unsuccessfulbuild".
+          Touching "cmTC_4c42e.dir\\Debug\\cmTC_4c42e.tlog\\cmTC_4c42e.lastbuildstate".
+        Done Building Project "C:\\Dev\\Repos\\CPPLearning\\CPPLrning\\build\\CMakeFiles\\CMakeScratch\\TryCompile-k73q9e\\cmTC_4c42e.vcxproj" (default targets).
         
         Build succeeded.
             0 Warning(s)
             0 Error(s)
         
-        Time Elapsed 00:00:00.53
+        Time Elapsed 00:00:00.56
         
       exitCode: 0
   -

@@ -1,6 +1,6 @@
-^C:\DEV\CPP\PROJECTS\P1\CMAKELISTS.TXT
+^C:\DEV\REPOS\CPPLEARNING\CPPLRNING\CMAKELISTS.TXT
 setlocal
-"C:\Program Files\CMake\bin\cmake.exe" -SC:/Dev/CPP/Projects/P1 -BC:/Dev/CPP/Projects/P1/build --check-stamp-file C:/Dev/CPP/Projects/P1/build/CMakeFiles/generate.stamp
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Dev/Repos/CPPLearning/CPPLrning -BC:/Dev/Repos/CPPLearning/CPPLrning/build --check-stamp-file C:/Dev/Repos/CPPLearning/CPPLrning/build/CMakeFiles/generate.stamp
 if %errorlevel% neq 0 goto :cmEnd
 :cmEnd
 endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
