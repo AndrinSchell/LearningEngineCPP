@@ -20,7 +20,7 @@ set(IMGUI_SOURCES
     ${IMGUI_PATH}/backends/imgui_impl_sdlrenderer2.cpp
 )
 
-# Create ImGui library FIRST
+# Create ImGui lib
 add_library(ImGui STATIC ${IMGUI_SOURCES})
 target_include_directories(ImGui PUBLIC 
     ${IMGUI_PATH}
@@ -28,20 +28,22 @@ target_include_directories(ImGui PUBLIC
 )
 target_link_libraries(ImGui PUBLIC SDL2::SDL2)
 
-# Create executable (don't include IMGUI_SOURCES again since we're linking the library)
-add_executable(TestProj src/main.cpp)
+# Add local libs
+add_subdirectory(src)
+add_subdirectory(apps)
 
-# Set include directories and link libraries for executable
+
+# Set include directories and link libraries for main Proj
 target_link_libraries(TestProj PRIVATE 
     SDL2::SDL2 
     SDL2::SDL2main
     ImGui
 )
 
-# Copy SDL2.dll automatically
-add_custom_command(
-    TARGET TestProj POST_BUILD
-    COMMAND ${CMAKE_COMMAND} -E copy_if_different
-        "$<TARGET_FILE:SDL2::SDL2>"
-        $<TARGET_FILE_DIR:TestProj>
+# link libs for lib
+target_link_libraries(TestProjLib PRIVATE 
+    SDL2::SDL2 
+    SDL2::SDL2main
+    ImGui
 )
+

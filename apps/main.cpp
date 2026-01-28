@@ -3,20 +3,10 @@
 #include "imgui.h"
 #include "backends/imgui_impl_sdl2.h"
 #include "backends/imgui_impl_sdlrenderer2.h"
+#include "debug_utils.h"
 
 
-void GUI()
-{
-    // Start ImGui frame
-    ImGui_ImplSDLRenderer2_NewFrame();
-    ImGui_ImplSDL2_NewFrame();
-    ImGui::NewFrame();
-        ImGui::Begin("Hello, ImGui!");
-        ImGui::Text("This is a simple example");
-        if (ImGui::Button("Click me!"))
-            printf("Button clicked!\n");
-        ImGui::End();
-}
+
 
 int main(int argc, char* argv[]) 
 {
@@ -68,6 +58,8 @@ int main(int argc, char* argv[])
     bool running = true;
     SDL_Event event;
 
+    HelperGUI hGui = HelperGUI();
+
     // Main loop
     while (running) {
         // Handle events
@@ -81,8 +73,11 @@ int main(int argc, char* argv[])
                 running = false;
             }
         }
+        ImGui_ImplSDLRenderer2_NewFrame();
+        ImGui_ImplSDL2_NewFrame();
+        ImGui::NewFrame();
 
-        GUI();
+        hGui.GUI();
 
         // Clear screen with a nice blue color
         SDL_SetRenderDrawColor(renderer, 50, 150, 200, 255);
