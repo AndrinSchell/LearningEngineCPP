@@ -4,6 +4,7 @@
 #include "backends/imgui_impl_sdl2.h"
 #include "backends/imgui_impl_sdlrenderer2.h"
 #include "debug_utils.h"
+#include "entt/entt.hpp"
 
 
 
@@ -79,16 +80,13 @@ int main(int argc, char* argv[])
 
         hGui.Performance(deltaTime);
 
-        // Clear screen with a nice blue color
         SDL_SetRenderDrawColor(renderer, 50, 150, 200, 255);
         SDL_RenderClear(renderer);
 
-        // Draw a simple rectangle
         SDL_SetRenderDrawColor(renderer, 255, 255, 255, 255);
         SDL_Rect rect = {300, 200, 200, 200};
         SDL_RenderFillRect(renderer, &rect);
 
-        // Present renderer
         ImGui::Render();
         ImGui_ImplSDLRenderer2_RenderDrawData(ImGui::GetDrawData(), renderer);
         SDL_RenderPresent(renderer);

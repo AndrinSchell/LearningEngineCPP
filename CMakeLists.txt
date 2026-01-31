@@ -3,6 +3,14 @@ project(TestProj LANGUAGES CXX)
 
 set(CMAKE_CXX_STANDARD 20)
 
+# ENTT
+set(ENTT_DIR "${CMAKE_SOURCE_DIR}/external/entt-3.16.0/single_include")
+set(ENTT_SRC ${ENTT_DIR})
+add_library(EnTT INTERFACE ${ENTT_SRC})
+set_target_properties(EnTT PROPERTIES LINKER_LANGUAGE CXX)
+target_include_directories(EnTT INTERFACE ${ENTT_DIR})
+
+
 # SDL
 set(SDL2_DIR "${CMAKE_SOURCE_DIR}/external/SDL2/SDL2-2.32.10/cmake")
 find_package(SDL2 CONFIG REQUIRED)
@@ -38,6 +46,7 @@ target_link_libraries(TestProj PRIVATE
     SDL2::SDL2 
     SDL2::SDL2main
     ImGui
+    EnTT
 )
 
 # link libs for lib
@@ -45,5 +54,7 @@ target_link_libraries(TestProjLib PRIVATE
     SDL2::SDL2 
     SDL2::SDL2main
     ImGui
+    EnTT
 )
 
+#target_link_libraries(TestProjLib PRIVATE EnTT::EnTT)
