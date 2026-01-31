@@ -10,21 +10,15 @@
 
 int main(int argc, char* argv[]) 
 {
-
-
-    // Initialize SDL
     if (SDL_Init(SDL_INIT_VIDEO) < 0) {
         std::cerr << "SDL could not initialize! SDL_Error: " << SDL_GetError() << std::endl;
         return 1;
     }
 
-    // Init Imgui
     IMGUI_CHECKVERSION();
     ImGui::CreateContext();
     ImGuiIO& io = ImGui::GetIO();
     
-    
-    // Create window
     SDL_Window* window = SDL_CreateWindow(
         "SDL2 Hello World",
         SDL_WINDOWPOS_CENTERED,
@@ -33,14 +27,12 @@ int main(int argc, char* argv[])
         600,
         SDL_WINDOW_SHOWN
     );
-    
     if (window == nullptr) {
         std::cerr << "Window could not be created! SDL_Error: " << SDL_GetError() << std::endl;
         SDL_Quit();
         return 1;
     }
     
-    // Create renderer
     SDL_Renderer* renderer = SDL_CreateRenderer(window, -1, SDL_RENDERER_ACCELERATED);
     if (renderer == nullptr) {
         std::cerr << "Renderer could not be created! SDL_Error: " << SDL_GetError() << std::endl;
@@ -48,20 +40,28 @@ int main(int argc, char* argv[])
         SDL_Quit();
         return 1;
     }
+    if (renderer == nullptr) {
+        std::cerr << "Renderer could not be created! SDL_Error: " << SDL_GetError() << std::endl;
+        SDL_Quit();
+        return 1;
+    }
 
-
-    // Setup Platform/Renderer backends
     ImGui_ImplSDL2_InitForSDLRenderer(window, renderer);
     ImGui_ImplSDLRenderer2_Init(renderer);
     
-    // Main loop flag
     bool running = true;
     SDL_Event event;
 
+    const int targetFps = 60;
+    float targetDelta = (1000.0f / targetFps);
+    int deltaTime = 1;
+    Uint64 frameStartTick = SDL_GetTicks();
+    
     HelperGUI hGui = HelperGUI();
 
     // Main loop
     while (running) {
+        frameStartTick = SDL_GetTicks();
         // Handle events
         while (SDL_PollEvent(&event)) {
             ImGui_ImplSDL2_ProcessEvent(&event);
@@ -77,7 +77,7 @@ int main(int argc, char* argv[])
         ImGui_ImplSDL2_NewFrame();
         ImGui::NewFrame();
 
-        hGui.GUI();
+        hGui.Performance(deltaTime);
 
         // Clear screen with a nice blue color
         SDL_SetRenderDrawColor(renderer, 50, 150, 200, 255);
@@ -92,6 +92,11 @@ int main(int argc, char* argv[])
         ImGui::Render();
         ImGui_ImplSDLRenderer2_RenderDrawData(ImGui::GetDrawData(), renderer);
         SDL_RenderPresent(renderer);
+
+        deltaTime = SDL_GetTicks64() - frameStartTick; 
+        if(deltaTime < targetDelta)
+            SDL_Delay(targetDelta - deltaTime);
+        deltaTime = SDL_GetTicks64() - frameStartTick;        
     }
 
     // Cleanup
