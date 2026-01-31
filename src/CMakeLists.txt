@@ -2,7 +2,7 @@
 
 # Create a library from all source files
 file(GLOB_RECURSE LIB_SOURCES 
-    "systems/*.cpp"
+    "ecs/systems/*.cpp"
     "utils/*.cpp"
     "core/*.cpp"
 )

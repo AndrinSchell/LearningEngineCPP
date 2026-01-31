@@ -3,6 +3,9 @@
 #include "imgui.h"
 #include "backends/imgui_impl_sdl2.h"
 #include "backends/imgui_impl_sdlrenderer2.h"
+#include "entt/entt.hpp"
+#include "world.h"
+#include "GUIComponents.h"
 
 class Engine
 {
@@ -12,7 +15,6 @@ private:
     SDL_Window* window;
     bool initRenderer();
     SDL_Renderer* renderer;
-
 
     bool running = true;
 
@@ -24,10 +26,13 @@ private:
     int deltaTime = 1;
     Uint64 frameStartTick;
 
+    World activeWorld = World();
+
 public:
     Engine(/* args */);
     ~Engine();
     void run();
+    void loadWorld(World world);
 };
 
 

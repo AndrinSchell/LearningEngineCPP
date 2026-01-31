@@ -16,15 +16,14 @@ Engine::Engine(/* args */)
 
     ImGui_ImplSDL2_InitForSDLRenderer(window, renderer);
     ImGui_ImplSDLRenderer2_Init(renderer);
-}
 
-Engine::~Engine()
-{
-    SDL_DestroyRenderer(renderer);
-    SDL_DestroyWindow(window);
-    SDL_Quit();
-}
+    auto &reg = activeWorld.getRegistry();
+    auto e = reg.create();
+    activeWorld.add<UI_WindowComponent>(e, "DEBUG");
+    activeWorld.add<UI_TextComponent>(e, "Hello world");
+    
 
+}
 
 bool Engine::initWinow()
 {
@@ -42,6 +41,7 @@ bool Engine::initWinow()
         return 1;
     }
 }
+
 bool Engine::initRenderer()
 {
     renderer = SDL_CreateRenderer(window, -1, SDL_RENDERER_ACCELERATED);
@@ -70,7 +70,6 @@ void Engine::handleEvents()
     }
 }
 
-
 void Engine::run()
 {
     while (running)
@@ -83,6 +82,9 @@ void Engine::run()
         ImGui::NewFrame();
 
         // Update Functions
+        activeWorld.update();
+        activeWorld.fixedUpdate(deltaTime);
+        activeWorld.render();
 
         ImGui::Render();
         ImGui_ImplSDLRenderer2_RenderDrawData(ImGui::GetDrawData(), renderer);
@@ -94,4 +96,12 @@ void Engine::run()
         deltaTime = SDL_GetTicks64() - frameStartTick;   
     }
     
+}
+
+Engine::~Engine()
+{
+    ImGui::DestroyContext();
+    SDL_DestroyRenderer(renderer);
+    SDL_DestroyWindow(window);
+    SDL_Quit();
 }

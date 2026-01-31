@@ -1,14 +1,24 @@
 #include "world.h"
 
 
-world::world(/* args */)
+World::World(/* args */)
+{
+
+}
+
+World::~World()
 {
 }
 
-world::~world()
+void World::render()
 {
+    renderUIs(registry);
 }
+void World::update()
+{
 
-void render();
-void update();
-void fixedUpdate(int deltaTime);
+}
+void World::fixedUpdate(int deltaTime)
+{
+    
+}
