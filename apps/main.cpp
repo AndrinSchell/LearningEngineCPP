@@ -5,12 +5,18 @@
 #include "backends/imgui_impl_sdlrenderer2.h"
 #include "debug_utils.h"
 #include "entt/entt.hpp"
+#include "Engine.h"
 
 
 
 
 int main(int argc, char* argv[]) 
 {
+
+    Engine engine = Engine();
+    engine.run();
+
+/* Moved to engine
     if (SDL_Init(SDL_INIT_VIDEO) < 0) {
         std::cerr << "SDL could not initialize! SDL_Error: " << SDL_GetError() << std::endl;
         return 1;
@@ -101,6 +107,7 @@ int main(int argc, char* argv[])
     SDL_DestroyRenderer(renderer);
     SDL_DestroyWindow(window);
     SDL_Quit();
+    */
     return 0;
 }
 
